@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/menu/menu",
+    "pages/cart/cart",
+    "pages/success/success"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#ffcccc",
+    "navigationBarTitleText": "祯祯的小外卖",
+    "navigationBarTextStyle": "black"
+  }
+}
